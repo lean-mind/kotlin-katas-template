@@ -1,8 +1,7 @@
 package dev.kata.stringcalculator
 
 import org.assertj.core.api.Assertions.*
-import io.mockk.every
-import io.mockk.mockk
+import io.mockk.*
 import org.junit.jupiter.api.Test
 
 internal class StringCalculatorShould {
